@@ -50,7 +50,7 @@
   "hero": {
     "status": "En línea desde {startYear}",
     "aka": "aka {nick}",
-    "role": "Dev full-stack · Especialista en FiveM",
+    "role": "Desarrollador Full-Stack",
     "lead": "{years} años creando sistemas para servidores de roleplay: gameplay en Lua, interfaces en React, APIs y la infraestructura que lo mantiene todo en línea. Licenciado en Derecho que eligió el código.",
     "primaryCta": "Ver trayectoria",
     "secondaryCta": "Hablemos",
@@ -110,7 +110,7 @@
     "stats": {
       "level": {
         "label": "Nivel",
-        "note": "años en FiveM"
+        "note": "años de experiencia"
       },
       "servers": {
         "label": "Servidores",
@@ -128,7 +128,7 @@
       }
     },
     "paragraphs": [
-      "Soy Murilo Araujo, pero en la comunidad todo el mundo me llama Ghst. Empecé a programar en {startYear} escribiendo scripts en Lua para servidores de roleplay en FiveM y nunca más paré.",
+      "Soy Murilo Araujo, pero en la comunidad todo el mundo me llama Ghst. Empecé a programar en {startYear} escribiendo scripts en Lua para servidores de roleplay y nunca más paré.",
       "Las interfaces dentro del juego me llevaron a React y TypeScript. Los servidores me llevaron al back-end y a la infraestructura. Hoy trabajo como full-stack: pienso el sistema, construyo la interfaz, escribo la API y cuido de dónde se ejecuta todo.",
       "Ah, y soy licenciado en Derecho. Estudié leyes, artículos y jurisprudencia, pero es entre bugs, deploys y servidores donde me siento en casa. Cambié los códigos legales por VS Code y no me arrepiento. El Derecho no se convirtió en mi profesión, pero me dejó una mirada más aguda sobre la vida."
     ],
