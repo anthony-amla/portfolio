@@ -1,0 +1,317 @@
+{
+  "$schema": "../project.schema.json",
+  "id": "vivo-pay",
+  "published": "2026-11-27",
+  "kind": "exclusive",
+  "kindLabel": {
+    "pt-BR": "Publi",
+    "en": "Ad",
+    "es": "Publi",
+    "it": "Adv",
+    "de": "Werbung"
+  },
+  "title": "Vivo Pay · The Last Mission",
+  "summary": {
+    "pt-BR": "App Vivo Pay no celular do personagem para a campanha The Last Mission: o jogador trocava o dinheiro do jogo por dinheiro de verdade na conta Vivo Pay. Fui o responsável técnico. Desenvolvido para a WinsVue.",
+    "en": "A Vivo Pay app on the in-game phone for The Last Mission campaign: players traded in-game money for real money in their Vivo Pay account. I was the technical lead. Built for WinsVue.",
+    "es": "App Vivo Pay en el celular del personaje para la campaña The Last Mission: el jugador cambiaba el dinero del juego por dinero real en su cuenta Vivo Pay. Fui el responsable técnico. Desarrollado para WinsVue.",
+    "it": "App Vivo Pay sul telefono del personaggio per la campagna The Last Mission: il giocatore scambiava i soldi del gioco con soldi veri sul conto Vivo Pay. Sono stato il responsabile tecnico. Sviluppato per WinsVue.",
+    "de": "Vivo-Pay-App auf dem Handy der Spielfigur für die Kampagne The Last Mission: Spieler tauschten Spielgeld gegen echtes Geld auf ihr Vivo-Pay-Konto. Ich war technisch verantwortlich. Entwickelt für WinsVue."
+  },
+  "cover": "/projects/vivo-pay/cover.webp",
+  "tags": ["Lua", "Vue", "TypeScript", "MySQL", "Google Sheets"],
+  "link": {
+    "href": "https://winsvue.com/news/26",
+    "label": {
+      "pt-BR": "Ler a matéria",
+      "en": "Read the story",
+      "es": "Leer la nota",
+      "it": "Leggi l'articolo",
+      "de": "Artikel lesen"
+    }
+  },
+  "servers": ["miami", "ladoleste", "revoada"],
+  "video": {
+    "src": "https://winsvue.com/assets/news/26/vivo-the-last-mission.mp4",
+    "poster": "https://winsvue.com/assets/news/26/VIVO-ACAO-POSTER.webp",
+    "caption": {
+      "pt-BR": "A ativação em um minuto",
+      "en": "The activation in one minute",
+      "es": "La activación en un minuto",
+      "it": "L'attivazione in un minuto",
+      "de": "Die Aktion in einer Minute"
+    }
+  },
+  "gallery": [
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-CAMPANHA.webp",
+      "caption": {
+        "pt-BR": "Arte oficial da campanha The Last Mission",
+        "en": "Official artwork for The Last Mission campaign",
+        "es": "Arte oficial de la campaña The Last Mission",
+        "it": "Grafica ufficiale della campagna The Last Mission",
+        "de": "Offizielles Motiv der Kampagne The Last Mission"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-PAY-CELULAR.webp",
+      "caption": {
+        "pt-BR": "O app Vivo Pay aberto no celular do personagem",
+        "en": "The Vivo Pay app open on the in-game phone",
+        "es": "El app Vivo Pay abierto en el celular del personaje",
+        "it": "L'app Vivo Pay aperta sul telefono del personaggio",
+        "de": "Die Vivo-Pay-App auf dem Handy der Spielfigur"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-PAY-SALDO.webp",
+      "caption": {
+        "pt-BR": "Tela inicial com o saldo do banco do jogo",
+        "en": "Home screen with the in-game bank balance",
+        "es": "Pantalla inicial con el saldo del banco del juego",
+        "it": "Schermata iniziale con il saldo della banca del gioco",
+        "de": "Startbildschirm mit dem Kontostand im Spiel"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-PAY-APROVADA.webp",
+      "caption": {
+        "pt-BR": "Troca aprovada, com R$ 100 a caminho da conta Vivo Pay",
+        "en": "Exchange approved, with R$100 on its way to the Vivo Pay account",
+        "es": "Cambio aprobado, con R$ 100 en camino a la cuenta Vivo Pay",
+        "it": "Scambio approvato, con R$ 100 in arrivo sul conto Vivo Pay",
+        "de": "Tausch genehmigt, R$ 100 sind auf dem Weg zum Vivo-Pay-Konto"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-PERSONAGEM-1.webp",
+      "caption": {
+        "pt-BR": "Funcionário da Vivo como personagem dentro da cidade",
+        "en": "A Vivo employee as a character inside the city",
+        "es": "Empleado de Vivo como personaje dentro de la ciudad",
+        "it": "Dipendente Vivo come personaggio in città",
+        "de": "Ein Vivo-Mitarbeiter als Figur in der Stadt"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-PERSONAGEM-2.webp",
+      "caption": {
+        "pt-BR": "Uniforme e crachá roxos da Vivo no jogo",
+        "en": "Vivo's purple uniform and badge in the game",
+        "es": "Uniforme y credencial morados de Vivo en el juego",
+        "it": "Divisa e badge viola di Vivo nel gioco",
+        "de": "Lila Uniform und Ausweis von Vivo im Spiel"
+      }
+    },
+    {
+      "src": "https://winsvue.com/assets/news/26/VIVO-DIRIGIVEL.webp",
+      "caption": {
+        "pt-BR": "Dirigível com a arte da campanha",
+        "en": "Blimp carrying the campaign artwork",
+        "es": "Dirigible con el arte de la campaña",
+        "it": "Dirigibile con la grafica della campagna",
+        "de": "Luftschiff mit dem Kampagnenmotiv"
+      }
+    }
+  ],
+  "features": {
+    "pt-BR": [
+      "App Vivo Pay no celular do personagem, com o visual da aba Pay do app da Vivo",
+      "Vínculo da conta Vivo Pay real, com aceite da LGPD",
+      "Troca de R$ 50, R$ 75 ou R$ 100 a partir do saldo do banco do jogo, aprovada na hora",
+      "Débito protegido: ou a troca é registrada e o saldo sai, ou nada acontece",
+      "Limite de 1 troca por pessoa, por CPF e por conta do jogo",
+      "Modo streamer que esconde CPF e conta da tela",
+      "Planilha em tempo real no Google Sheets para a equipe que fazia os pagamentos",
+      "Funcionando em bases e celulares diferentes, com o protocolo identificando cada cidade"
+    ],
+    "en": [
+      "Vivo Pay app on the in-game phone, styled like the Pay tab in Vivo's app",
+      "Links the real Vivo Pay account, with LGPD consent",
+      "Trade R$50, R$75 or R$100 from the in-game bank balance, approved on the spot",
+      "Protected debit: either the exchange is recorded and the balance leaves, or nothing happens",
+      "Limit of 1 exchange per person, per CPF and per game account",
+      "Streamer mode that hides the CPF and account from the screen",
+      "Real-time Google Sheets spreadsheet for the team handling payments",
+      "Runs on different server bases and phones, with the protocol identifying each city"
+    ],
+    "es": [
+      "App Vivo Pay en el celular del personaje, con el aspecto de la pestaña Pay de la app de Vivo",
+      "Vinculación de la cuenta Vivo Pay real, con consentimiento LGPD",
+      "Cambio de R$ 50, R$ 75 o R$ 100 desde el saldo del banco del juego, aprobado al instante",
+      "Débito protegido: o el cambio queda registrado y el saldo sale, o no pasa nada",
+      "Límite de 1 cambio por persona, por CPF y por cuenta del juego",
+      "Modo streamer que oculta el CPF y la cuenta de la pantalla",
+      "Hoja de cálculo en tiempo real en Google Sheets para el equipo de pagos",
+      "Funciona en bases y celulares distintos, con el protocolo identificando cada ciudad"
+    ],
+    "it": [
+      "App Vivo Pay sul telefono del personaggio, con l'aspetto della scheda Pay dell'app Vivo",
+      "Collegamento del conto Vivo Pay reale, con consenso LGPD",
+      "Scambio di R$ 50, R$ 75 o R$ 100 dal saldo della banca del gioco, approvato subito",
+      "Addebito protetto: o lo scambio viene registrato e il saldo esce, o non succede nulla",
+      "Limite di 1 scambio per persona, per CPF e per account di gioco",
+      "Modalità streamer che nasconde CPF e conto dallo schermo",
+      "Foglio Google Sheets in tempo reale per il team che gestiva i pagamenti",
+      "Funziona su basi e telefoni diversi, con il protocollo che identifica ogni città"
+    ],
+    "de": [
+      "Vivo-Pay-App auf dem Handy der Spielfigur, im Look des Pay-Tabs der Vivo-App",
+      "Verknüpfung des echten Vivo-Pay-Kontos mit LGPD-Einwilligung",
+      "Tausch von R$ 50, R$ 75 oder R$ 100 vom Kontostand im Spiel, sofort genehmigt",
+      "Geschützte Abbuchung: Entweder wird der Tausch gespeichert und das Guthaben abgebucht, oder es passiert nichts",
+      "Limit von 1 Tausch pro Person, pro CPF und pro Spielkonto",
+      "Streamer-Modus, der CPF und Konto auf dem Bildschirm ausblendet",
+      "Google-Sheets-Tabelle in Echtzeit für das Team, das die Auszahlungen machte",
+      "Läuft auf unterschiedlichen Serverbasen und Handys, das Protokoll kennzeichnet jede Stadt"
+    ]
+  },
+  "about": {
+    "pt-BR": [
+      "Em 18 de novembro de 2026, a Vivo entrou nas cidades da WinsVue com a campanha The Last Mission. A missão era simples: achar o funcionário da Vivo dentro da cidade e trocar o dinheiro do jogo por dinheiro de verdade, creditado na conta Vivo Pay.",
+      "Fui o responsável técnico do projeto. Construí o app Vivo Pay dentro do celular do personagem e toda a integração com o servidor: vínculo da conta com aceite da LGPD, saldo do banco do jogo, troca de R$ 50, R$ 75 ou R$ 100 aprovada na hora e uma planilha em tempo real para a equipe que fazia os pagamentos.",
+      "Com dinheiro real envolvido, nenhuma troca podia duplicar ou se perder, e o mesmo app precisou rodar em bases com bancos e celulares diferentes. No fim, cerca de 300 jogadores participaram e R$ 30 mil foram distribuídos.",
+      "Foi um dos projetos mais legais em que trabalhei. O app era só uma peça de um ecossistema inteiro: a marca da Vivo, o time da WinsVue, a staff das cidades com os personagens, os outdoors e o dirigível, os streamers jogando ao vivo e a equipe que fazia os pagamentos. Cada decisão técnica envolvia gente de áreas diferentes, e ver tudo funcionando junto no dia, com o jogo e a vida real conectados, foi o que fez valer a pena."
+    ],
+    "en": [
+      "On November 18, 2026, Vivo entered WinsVue's cities with The Last Mission campaign. The mission was simple: find the Vivo employee inside the city and trade in-game money for real money, credited to a Vivo Pay account.",
+      "I was the technical lead. I built the Vivo Pay app inside the in-game phone and the whole server integration: account linking with LGPD consent, the in-game bank balance, R$50, R$75 or R$100 exchanges approved on the spot, and a real-time spreadsheet for the team handling payments.",
+      "With real money involved, no exchange could be duplicated or lost, and the same app had to run on server bases with different banks and phones. In the end, around 300 players took part and R$30,000 was paid out.",
+      "It was one of the coolest projects I've worked on. The app was just one piece of a whole ecosystem: the Vivo brand, the WinsVue team, the city staff with the characters, the billboards and the blimp, streamers playing live and the team handling payments. Every technical decision involved people from different areas, and seeing it all work together on the day, with the game and real life connected, is what made it worth it."
+    ],
+    "es": [
+      "El 18 de noviembre de 2026, Vivo entró en las ciudades de WinsVue con la campaña The Last Mission. La misión era simple: encontrar al empleado de Vivo dentro de la ciudad y cambiar el dinero del juego por dinero real, acreditado en la cuenta Vivo Pay.",
+      "Fui el responsable técnico del proyecto. Construí el app Vivo Pay dentro del celular del personaje y toda la integración con el servidor: vinculación de la cuenta con consentimiento LGPD, saldo del banco del juego, cambios de R$ 50, R$ 75 o R$ 100 aprobados al instante y una hoja de cálculo en tiempo real para el equipo de pagos.",
+      "Con dinero real de por medio, ningún cambio podía duplicarse ni perderse, y el mismo app tuvo que funcionar en bases con bancos y celulares distintos. Al final, cerca de 300 jugadores participaron y se repartieron R$ 30.000.",
+      "Fue uno de los proyectos más divertidos en los que trabajé. El app era solo una pieza de todo un ecosistema: la marca Vivo, el equipo de WinsVue, el staff de las ciudades con los personajes, los carteles y el dirigible, los streamers jugando en vivo y el equipo de pagos. Cada decisión técnica involucraba a gente de áreas distintas, y ver todo funcionando junto ese día, con el juego y la vida real conectados, fue lo que hizo que valiera la pena."
+    ],
+    "it": [
+      "Il 18 novembre 2026 Vivo è entrata nelle città di WinsVue con la campagna The Last Mission. La missione era semplice: trovare il dipendente Vivo in città e scambiare i soldi del gioco con soldi veri, accreditati sul conto Vivo Pay.",
+      "Sono stato il responsabile tecnico del progetto. Ho costruito l'app Vivo Pay dentro il telefono del personaggio e tutta l'integrazione con il server: collegamento del conto con consenso LGPD, saldo della banca del gioco, scambi da R$ 50, R$ 75 o R$ 100 approvati subito e un foglio in tempo reale per il team dei pagamenti.",
+      "Con soldi veri in gioco, nessuno scambio poteva duplicarsi o andare perso, e la stessa app doveva girare su basi con banche e telefoni diversi. Alla fine hanno partecipato circa 300 giocatori e sono stati distribuiti R$ 30.000.",
+      "È stato uno dei progetti più belli su cui abbia lavorato. L'app era solo un pezzo di un intero ecosistema: il marchio Vivo, il team di WinsVue, lo staff delle città con i personaggi, i cartelloni e il dirigibile, gli streamer in diretta e il team dei pagamenti. Ogni decisione tecnica coinvolgeva persone di aree diverse, e vedere tutto funzionare insieme quel giorno, con il gioco e la vita reale collegati, ha ripagato ogni sforzo."
+    ],
+    "de": [
+      "Am 18. November 2026 kam Vivo mit der Kampagne The Last Mission in die Städte von WinsVue. Die Mission war einfach: den Vivo-Mitarbeiter in der Stadt finden und Spielgeld gegen echtes Geld tauschen, gutgeschrieben auf dem Vivo-Pay-Konto.",
+      "Ich war technisch verantwortlich. Ich habe die Vivo-Pay-App auf dem Handy der Spielfigur gebaut und die komplette Serveranbindung: Kontoverknüpfung mit LGPD-Einwilligung, Kontostand im Spiel, sofort genehmigte Tausche über R$ 50, R$ 75 oder R$ 100 und eine Echtzeit-Tabelle für das Team, das die Auszahlungen machte.",
+      "Weil echtes Geld im Spiel war, durfte kein Tausch doppelt passieren oder verloren gehen, und dieselbe App musste auf Serverbasen mit unterschiedlichen Banken und Handys laufen. Am Ende machten rund 300 Spieler mit, und R$ 30.000 wurden ausgezahlt.",
+      "Es war eines der coolsten Projekte, an denen ich gearbeitet habe. Die App war nur ein Teil eines ganzen Ökosystems: die Marke Vivo, das WinsVue-Team, das Stadt-Staff mit den Figuren, die Plakate und das Luftschiff, Streamer live im Spiel und das Team für die Auszahlungen. Jede technische Entscheidung betraf Leute aus verschiedenen Bereichen, und am Kampagnentag zu sehen, wie alles zusammenspielte und Spiel und echtes Leben verband, war jede Mühe wert."
+    ]
+  },
+  "impact": [
+    {
+      "value": "~300",
+      "label": {
+        "pt-BR": "jogadores trocaram dinheiro do jogo",
+        "en": "players traded in-game money",
+        "es": "jugadores cambiaron dinero del juego",
+        "it": "giocatori hanno scambiato soldi del gioco",
+        "de": "Spieler tauschten Spielgeld"
+      }
+    },
+    {
+      "value": {
+        "pt-BR": "R$ 30 mil",
+        "en": "R$30k",
+        "es": "R$ 30 mil",
+        "it": "R$ 30 mila",
+        "de": "R$ 30.000"
+      },
+      "label": {
+        "pt-BR": "distribuídos em contas Vivo Pay",
+        "en": "paid out to Vivo Pay accounts",
+        "es": "repartidos en cuentas Vivo Pay",
+        "it": "distribuiti su conti Vivo Pay",
+        "de": "auf Vivo-Pay-Konten ausgezahlt"
+      }
+    },
+    {
+      "value": "3",
+      "label": {
+        "pt-BR": "cidades com a campanha",
+        "en": "cities running the campaign",
+        "es": "ciudades con la campaña",
+        "it": "città con la campagna",
+        "de": "Städte mit der Kampagne"
+      }
+    },
+    {
+      "value": {
+        "pt-BR": "1 troca",
+        "en": "1 exchange",
+        "es": "1 cambio",
+        "it": "1 scambio",
+        "de": "1 Tausch"
+      },
+      "label": {
+        "pt-BR": "por pessoa, por CPF e por conta",
+        "en": "per person, per CPF and per account",
+        "es": "por persona, por CPF y por cuenta",
+        "it": "per persona, per CPF e per account",
+        "de": "pro Person, pro CPF und pro Konto"
+      }
+    }
+  ],
+  "stack": [
+    {
+      "name": "Lua",
+      "role": {
+        "pt-BR": "Servidor e client do resource no FiveM",
+        "en": "Server and client of the FiveM resource",
+        "es": "Servidor y client del resource en FiveM",
+        "it": "Server e client della resource FiveM",
+        "de": "Server und Client der FiveM-Resource"
+      }
+    },
+    {
+      "name": "Vue",
+      "role": {
+        "pt-BR": "Interface do app no celular do jogo",
+        "en": "App interface on the in-game phone",
+        "es": "Interfaz del app en el celular del juego",
+        "it": "Interfaccia dell'app sul telefono di gioco",
+        "de": "Oberfläche der App auf dem Handy im Spiel"
+      }
+    },
+    {
+      "name": "TypeScript",
+      "role": {
+        "pt-BR": "Telas e estado do app",
+        "en": "App screens and state",
+        "es": "Pantallas y estado del app",
+        "it": "Schermate e stato dell'app",
+        "de": "Screens und Zustand der App"
+      }
+    },
+    {
+      "name": "MySQL",
+      "role": {
+        "pt-BR": "Vínculos e trocas, com travas contra duplicidade",
+        "en": "Links and exchanges, with locks against duplicates",
+        "es": "Vínculos y cambios, con bloqueos contra duplicados",
+        "it": "Collegamenti e scambi, con blocchi contro i duplicati",
+        "de": "Verknüpfungen und Tausche, mit Sperren gegen Duplikate"
+      }
+    },
+    {
+      "name": "Google Sheets",
+      "role": {
+        "pt-BR": "Planilha de pagamentos em tempo real",
+        "en": "Real-time payments spreadsheet",
+        "es": "Hoja de pagos en tiempo real",
+        "it": "Foglio dei pagamenti in tempo reale",
+        "de": "Auszahlungstabelle in Echtzeit"
+      }
+    },
+    {
+      "name": "vRP",
+      "role": {
+        "pt-BR": "Banco, personagens e permissões das cidades",
+        "en": "The cities' bank, characters and permissions",
+        "es": "Banco, personajes y permisos de las ciudades",
+        "it": "Banca, personaggi e permessi delle città",
+        "de": "Bank, Figuren und Rechte der Städte"
+      }
+    }
+  ]
+}

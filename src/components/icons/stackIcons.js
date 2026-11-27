@@ -30,6 +30,8 @@ const GENERIC = {
   mstscax: 'server',
   velopack: 'archive',
   githubactions: 'github',
+  googlesheets: 'chart',
+  vrp: 'server',
 }
 
 /** "Liderança" -> "lideranca", "Node.js" -> "nodejs", "C#" -> "csharp". */
